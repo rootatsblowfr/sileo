@@ -59,13 +59,13 @@
     },
     {
      "class": "DepictionSubheaderView",
-     "title": "Intensité et ton",
+     "title": "Intensité",
      "useBoldText": true,
      "useBottomMargin": false
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "De l'ultra-faible à 100 %, et du blanc froid à l'ambre chaud sur les flashs True Tone.",
+     "markdown": "De l'ultra-faible à 100 %. Le réglage du ton froid / ambre reviendra dans une prochaine version.",
      "useSpacing": false
     },
     {
@@ -132,7 +132,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "Le ton (froid ↔ ambre) passe par des paramètres privés du pilote de flash (mediaserverd / cameracaptured). Ils peuvent varier selon l'iPhone et la version d'iOS : si le ton ne change pas, l'intensité et tout le reste fonctionnent quand même. Le stroboscope rapide peut gêner les personnes photosensibles."
+     "markdown": "Le réglage du ton (froid ↔ ambre) est désactivé depuis la 1.0.2 : il faisait planter mediaserverd sur iOS 16.7. Le stroboscope rapide peut gêner les personnes photosensibles."
     },
     {
      "class": "DepictionSeparatorView"
@@ -144,7 +144,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "1.0.1"
+     "text": "1.0.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -177,6 +177,15 @@
    "tabname": "Nouveautés",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "1.0.2",
+     "useBoldText": true
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "- Corrige les plantages en boucle de mediaserverd (et le redémarrage qui suivait) : le réglage du ton est retiré pour l'instant.\n- Journal de diagnostic dans /var/mobile/Library/Logs/FlashlightPro.log."
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "1.0.1",
